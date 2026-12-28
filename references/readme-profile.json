@@ -1,8 +1,25 @@
 {
   "skill_description": "XXD Panel 083｜Ugly-Cute Character Journal: rethinks a photo before redrawing it, keeps one subject plus at most one or two hints of setting, finds its funniest personality, action or contrast, and turns it into a deliberately ugly but instantly recognisable comic character in an ugly-cute naive doodle style — loose, shaky, uneven outlines, controlled wrong proportions, abandoned perspective and clumsy, lopsided shapes — coloured with crayon, coloured pencil, dry brush or rough flat fills that miss the lines and leave gaps, in a few of the photo's most spirited colours, on a clean pale ground with lots of whitespace and at most a short handwritten quip. Outputs PNG top-bottom or left-right comparisons, design-only images, or phone/tablet/desktop/watch wallpapers, from one photo or a folder. Use when the user invokes xxd-panel-083 or asks for ugly-cute, wonky doodle, deliberately badly drawn or funny character illustration from a photo.",
-  "short_description": "丑萌角色志：只留一个主体，把照片里最好笑的性格故意画歪画笨，成一个丑萌喜剧角色",
+  "short_description": "蜡笔小怪人·稚拙涂鸦法·挂耳咖啡包：只留一个主体，把照片里最好笑的性格故意画歪画笨，成一个丑萌喜剧角色",
   "zh-CN": {
-    "name": "丑萌角色志",
+    "name": "蜡笔小怪人·稚拙涂鸦法·挂耳咖啡包",
+    "old_name": "丑萌角色志",
+    "open": "在这儿，画得太工整反倒算输。红花、喷壶和瓷砖楼，都长出细手脚，涂成歪斜的蜡笔小怪。",
+    "points": [
+      {
+        "title": "把方正的瓷砖楼画歪了",
+        "text": "元旦瓷砖楼那张，墙上的小灰点歪歪扭扭。笔直的墙边和窗框也画歪了。底边伸出细腿，楼身一歪，冷硬的墙就像要往前蹦。",
+        "sample": "sample-10.png"
+      },
+      {
+        "title": "喷壶自己动手开喷",
+        "text": "黑白喷壶那张，旁边写着「好东西也会消失」。喷壶自己却长出细胳膊，瞪着眼捏下扳机往外喷。一句严肃的旁白，硬是被这傻动作逗破了功。",
+        "sample": "sample-07.png"
+      }
+    ],
+    "trick": "先挑一样显眼的物件，安上圆眼和细手脚。再用粗蜡笔勾边涂色，画歪、越线或漏白都留着。最后补一句短话。轮廓守住了，画法故意笨，笑点才立得住。",
+    "trick_prompt": "浅白底丑萌涂鸦，主体化成带圆眼和细手脚的笨拙角色，粗蜡笔勾边平涂，留着画歪、越线和漏白，旁配手写短词。",
+    "when": "外形简单又一本正经的东西：一只喷壶、两只酒杯，或一面老墙。",
     "tagline": "只留下照片里一个主体，把它最好笑的那点性格故意画丑、画笨，但一眼认得出。",
     "look": "画面通常只有一个主体，最多再加一两个必要的环境暗示，背景和杂物几乎全删。照片里最有趣的动作、表情或反差被放大：比例故意失准、透视放弃、形体歪斜笨拙，轮廓线松散发抖，像“不太会画”但其实经过控制。用蜡笔、彩铅、干刷或粗糙平涂上色，会越线、漏白、留摩擦颗粒，颜色只取照片里最有精神的几种。底色干净浅淡，大量留白；文字最多一句随手写的吐槽或旁白。",
     "traits": ["Ugly-cute", "Wonky手绘", "故意失准", "单一主体", "粗糙蜡笔", "少怪笨准"],
