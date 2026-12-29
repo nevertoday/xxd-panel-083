@@ -1,5 +1,5 @@
 {
-  "skill_description": "XXD Panel 083｜Ugly-Cute Character Journal: rethinks a photo before redrawing it, keeps one subject plus at most one or two hints of setting, finds its funniest personality, action or contrast, and turns it into a deliberately ugly but instantly recognisable comic character in an ugly-cute naive doodle style — loose, shaky, uneven outlines, controlled wrong proportions, abandoned perspective and clumsy, lopsided shapes — coloured with crayon, coloured pencil, dry brush or rough flat fills that miss the lines and leave gaps, in a few of the photo's most spirited colours, on a clean pale ground with lots of whitespace and at most a short handwritten quip. Outputs PNG top-bottom or left-right comparisons, design-only images, or phone/tablet/desktop/watch wallpapers, from one photo or a folder. Use when the user invokes xxd-panel-083 or asks for ugly-cute, wonky doodle, deliberately badly drawn or funny character illustration from a photo.",
+  "skill_description": "XXD Panel 083｜Little Crayon Monsters · Naïve Doodle · Drip Coffee Bag: rethinks a photo before redrawing it, keeps one subject plus at most one or two hints of setting, finds its funniest personality, action or contrast, and turns it into a deliberately ugly but instantly recognisable comic character in an ugly-cute naive doodle style — loose, shaky, uneven outlines, controlled wrong proportions, abandoned perspective and clumsy, lopsided shapes — coloured with crayon, coloured pencil, dry brush or rough flat fills that miss the lines and leave gaps, in a few of the photo's most spirited colours, on a clean pale ground with lots of whitespace and at most a short handwritten quip. Outputs PNG top-bottom or left-right comparisons, design-only images, or phone/tablet/desktop/watch wallpapers, from one photo or a folder. Use when the user invokes xxd-panel-083 or asks for ugly-cute, wonky doodle, deliberately badly drawn or funny character illustration from a photo.",
   "short_description": "蜡笔小怪人·稚拙涂鸦法·挂耳咖啡包：只留一个主体，把照片里最好笑的性格故意画歪画笨，成一个丑萌喜剧角色",
   "zh-CN": {
     "name": "蜡笔小怪人·稚拙涂鸦法·挂耳咖啡包",
@@ -35,7 +35,24 @@
     ]
   },
   "en": {
-    "name": "Ugly-Cute Character Journal",
+    "name": "Little Crayon Monsters · Naïve Doodle · Drip Coffee Bag",
+    "old_name": "Ugly-Cute Character Journal",
+    "open": "Around here, drawing too neatly counts as losing. Red flowers, a spray bottle and a tiled building all sprout skinny arms and legs, turning into wonky little crayon monsters.",
+    "points": [
+      {
+        "title": "A boxy tiled building drawn crooked",
+        "text": "In the New Year's tiled-building piece, the little grey dots on the wall go all wonky. The wall edges and window frames, straight in the photo, are drawn crooked too. Thin legs poke out from the bottom edge, and with the building leaning over, the cold, hard wall looks ready to hop forward.",
+        "sample": "sample-10.png"
+      },
+      {
+        "title": "The spray bottle pulls its own trigger",
+        "text": "In the black-and-white spray-bottle piece, the text beside it reads “Good Things Disappear Too.” Yet the bottle grows thin arms, stares wide-eyed and squeezes its own trigger, sending a spray outwards. That silly move completely punctures a serious aside.",
+        "sample": "sample-07.png"
+      }
+    ],
+    "trick": "Pick one standout object and turn it into a naïve doodle with round eyes and thin arms and legs. Outline and colour it with a thick crayon, leaving crooked lines, strokes spilling slightly past the edge and uncoloured gaps right where they are. Finish with a short phrase. Keeping the outline recognisable while making the drawing clumsy on purpose is what makes the joke land.",
+    "trick_prompt": "An ugly-cute naïve doodle on a pale off-white background, turning the main subject into a clumsy character with round eyes and thin arms and legs, outlined and coloured in flat fills with a thick crayon, keeping crooked lines, colour spilling slightly past the lines and uncoloured gaps, paired with a short handwritten phrase beside it.",
+    "when": "Simple, straight-faced things: a spray bottle, two wine glasses or an old wall.",
     "tagline": "Keeps one subject from your photo and draws its funniest trait deliberately ugly and clumsy, yet instantly recognisable.",
     "look": "There is usually only one subject, with at most one or two essential hints of setting, and almost all background and clutter removed. The funniest action, expression or contrast in the photo is exaggerated: proportions are deliberately off, perspective is dropped, shapes are lopsided and clumsy, and outlines are loose and shaky, as if drawn by someone who can't quite draw, but under control. Colour goes on in crayon, coloured pencil, dry brush or rough flat fills that cross lines, leave gaps and show grain, using only a few of the photo's most spirited colours. The ground is clean and pale with lots of white space, and the text is at most one jotted quip or aside.",
     "traits": ["Ugly-cute", "Wonky hand drawing", "Deliberately off", "Single subject", "Rough crayon", "Sparse, odd, clumsy, accurate"],
@@ -51,10 +68,27 @@
     ]
   },
   "ja": {
-    "name": "ブサかわキャラ手帳",
-    "tagline": "写真から主役を一つだけ残し、そのいちばん可笑しい性格をわざと下手に不器用に、でもひと目でわかるように描きます。",
+    "name": "クレヨンのへんてこキャラ・ヘタウマ落書き・ドリップバッグ",
+    "old_name": "ブサかわキャラ手帳",
+    "open": "ここでは、きれいに描けたら負けです。赤い花にもスプレーボトルにもタイルの建物にも細い手足が生えて、クレヨンの歪んだへんてこキャラになります。",
+    "points": [
+      {
+        "title": "タイル張りの四角い建物を歪ませる",
+        "text": "元日のタイルの建物が描かれた1枚では、壁の小さな灰色の点がどれもよれています。まっすぐだった壁の縁や窓枠も、斜めに歪めて描かれています。下の縁から細い脚が生えて建物ごと傾いているので、冷たく硬い壁が今にも前へ跳ね出しそうです。",
+        "sample": "sample-10.png"
+      },
+      {
+        "title": "自分でトリガーを引くスプレーボトル",
+        "text": "モノクロのスプレーボトルの1枚では、横に「Good Things Disappear Too.」（いいものも消えてしまう）と添えられています。それなのにボトル自身から細い腕が生え、目を見開いてトリガーを引き、外へ噴射しています。まじめな言葉なのに、このとぼけた動きで一気に緊張感が吹き飛んでしまいます。",
+        "sample": "sample-07.png"
+      }
+    ],
+    "trick": "まず目立つものを1つ選び、丸い目と細い手足をつけます。次に太いクレヨンで縁取ってベタ塗りし、歪みやはみ出し、塗り残しはあえてそのまま残します。最後に短い言葉を添えるだけ。輪郭はちゃんと残しつつ、わざとヘタウマ落書きにするからこそ、おかしさが引き立ちます。",
+    "trick_prompt": "オフホワイトの背景に描くヘタウマ落書き。主体は丸い目と細い手足がついた不格好なキャラクターにデフォルメし、太いクレヨンで縁取ってベタ塗りする。歪み、はみ出し、塗り残しを残し、横に手書きの短い言葉を添える。",
+    "when": "形がシンプルで、生真面目な印象のあるもの。スプレーボトル1本、グラス2つ、古い壁1面など。",
+    "tagline": "写真の主役を1つだけ残し、いちばん笑える持ち味を生かして、わざと不格好にぎこちなく描きますが、元のものはひと目でわかります。",
     "look": "画面にはたいてい主役が一つだけで、必要な場面のヒントは多くても一、二個、背景や雑多な物はほとんど消します。写真でいちばん面白い動き、表情、ギャップを大きくし、比率はわざと狂わせ、遠近は捨て、形はゆがんで不器用に、輪郭はゆるく震えます。「あまり絵がうまくない人」が描いたようでいて、実はコントロールされています。色はクレヨン、色鉛筆、ドライブラシ、ざらっとしたベタ塗りで、はみ出し、塗り残し、こすれた粒子が残り、写真でいちばん元気のある数色だけを使います。地はすっきりした淡い色で余白が多く、文字はあっても走り書きのツッコミやひと言だけです。",
-    "traits": ["ブサかわ", "いびつな手描き", "わざとずらす", "主役は一つ", "ざらっとしたクレヨン", "少なく・変で・不器用で・正確"],
+    "traits": ["ブサかわいい", "歪んだ手描き", "あえてのズレ", "主役は1つだけ", "粗めのクレヨン", "要素少なめ・へんてこ・不器用・特徴は的確"],
     "good": [
       "性格や表情がはっきりした動物：にらむ猫、首をかしげる犬、口を開けたガチョウ",
       "少し気まずさやギャップのある瞬間：雨でずぶ濡れの人、酸っぱいものを食べた顔、荷物を積みすぎた小さな車",
@@ -67,10 +101,27 @@
     ]
   },
   "ko": {
-    "name": "못생기고 귀여운 캐릭터 저널",
-    "tagline": "사진에서 주인공 하나만 남기고, 그 가장 웃긴 성격을 일부러 못생기고 서툴게, 하지만 한눈에 알아보게 그립니다.",
+    "name": "크레용 꼬마 괴물 · 서툰 낙서 · 드립백 커피",
+    "old_name": "못생기고 귀여운 캐릭터 저널",
+    "open": "여기선 너무 반듯하게 그리면 오히려 진 거예요. 빨간 꽃, 분무기, 타일 건물 모두 가느다란 팔다리가 돋아 삐뚤빼뚤한 크레용 꼬마 괴물이 돼요.",
+    "points": [
+      {
+        "title": "네모반듯한 타일 건물을 삐뚤게",
+        "text": "새해 첫날 타일 건물 그림에서는 벽면의 작은 회색 점들이 삐뚤빼뚤해요. 곧았던 벽 가장자리와 창틀도 비뚤게 그렸어요. 아래쪽에서 가느다란 다리가 뻗어 나오고 건물까지 기우니, 차갑고 딱딱한 벽이 곧 앞으로 펄쩍 뛸 것 같아요.",
+        "sample": "sample-10.png"
+      },
+      {
+        "title": "직접 방아쇠를 당기는 분무기",
+        "text": "흑백 분무기 그림 옆에는 'Good Things Disappear Too.'(좋은 것도 사라진다)라고 적혀 있어요. 그런데 정작 분무기는 가느다란 팔을 달고 눈을 동그랗게 뜬 채 방아쇠를 당겨 앞으로 뿌려요. 진지한 한마디가 이 바보 같은 동작 하나에 툭 무너져 웃음이 나요.",
+        "sample": "sample-07.png"
+      }
+    ],
+    "trick": "먼저 눈에 띄는 사물 하나를 골라 동그란 눈과 가느다란 팔다리를 달아 줘요. 그다음 굵은 크레용으로 윤곽을 따고 색을 칠하되, 삐뚤어진 선과 선 밖으로 삐져나온 부분, 덜 칠한 흰 여백은 그대로 둬요. 마지막으로 짧은 한마디를 덧붙이면 돼요. 윤곽만 지키고 서툰 낙서처럼 일부러 어설프게 그려야 웃음 포인트가 제대로 살아나요.",
+    "trick_prompt": "밝은 미색 배경의 못생겼지만 귀여운 서툰 낙서, 피사체를 동그란 눈과 가느다란 팔다리가 달린 어설픈 캐릭터로 변형, 굵은 크레용 윤곽선과 평면 채색, 삐뚤어진 선·선 밖으로 삐져나온 칠·덜 칠한 흰 여백을 그대로 남김, 옆에 짧은 손글씨 추가.",
+    "when": "생김새가 단순하면서도 진지해 보이는 사물: 분무기 하나, 술잔 두 개, 혹은 낡은 벽 한 면.",
+    "tagline": "사진 속 피사체 하나만 남겨 가장 웃긴 구석을 일부러 못생기고 어설프게 그리지만, 한눈에 알아볼 수 있습니다.",
     "look": "화면에는 보통 주인공 하나만 있고, 꼭 필요한 환경 힌트는 많아야 한두 개이며, 배경과 잡동사니는 거의 다 지웁니다. 사진에서 가장 재미있는 동작, 표정, 반전을 크게 키워 비율은 일부러 틀리고, 원근은 버리고, 형태는 삐뚤고 서툴며, 윤곽선은 느슨하게 떨립니다. '그림을 잘 못 그리는 사람'이 그린 것 같지만 사실은 조절된 것입니다. 색은 크레용, 색연필, 마른 붓, 거친 평면 채색으로 칠해 선을 넘고, 빈 곳이 남고, 긁힌 입자가 보이며, 사진에서 가장 기운 있는 몇 가지 색만 씁니다. 바탕은 깨끗하고 연하며 여백이 많고, 글자는 있어도 휘갈긴 한마디 태클이나 혼잣말 정도입니다.",
-    "traits": ["어글리 큐트", "삐뚤빼뚤 손그림", "일부러 어긋나게", "단일 주인공", "거친 크레용", "적고·이상하고·서툴고·정확하게"],
+    "traits": ["못생겼지만 귀여움", "삐뚤빼뚤한 손그림", "의도된 어긋남", "단일 피사체", "거친 크레용", "간결함·엉뚱함·서툼·정확함"],
     "good": [
       "성격이나 표정이 뚜렷한 동물: 째려보는 고양이, 고개 갸웃하는 강아지, 입 벌린 거위",
       "조금 민망하거나 반전이 있는 순간: 비에 홀딱 젖은 사람, 신 걸 먹은 표정, 짐을 잔뜩 실은 작은 차",
@@ -83,10 +134,27 @@
     ]
   },
   "ar": {
-    "name": "دفتر الشخصيات القبيحة الظريفة",
-    "tagline": "يُبقي عنصراً واحداً من صورتك ويرسم أطرف ما في شخصيته قبيحاً وأخرق عن قصد، لكنه يُعرف من النظرة الأولى.",
+    "name": "كائنات غريبة بأقلام الشمع · خربشة طفولية · ظرف قهوة مقطرة",
+    "old_name": "دفتر الشخصيات القبيحة الظريفة",
+    "open": "هنا، الرسم المتقن أكثر من اللازم يعني الخسارة. الزهرة الحمراء والبخاخ ومبنى البلاط تنبت لها أذرع وسيقان رفيعة، وتتحول بأقلام الشمع إلى كائنات غريبة بخطوط مائلة.",
+    "points": [
+      {
+        "title": "مبنى البلاط المنتظم صار مائلاً",
+        "text": "في لوحة مبنى البلاط الخاصة برأس السنة، رُسِمت النقاط الرمادية الصغيرة على الجدار مائلة وغير منتظمة. حتى حواف الجدار المستقيمة وإطارات النوافذ لم تبقَ على استقامتها. ومع خروج ساقين رفيعتين من الحافة السفلية وميلان المبنى، يبدو الجدار البارد والصلب وكأنه سيقفز إلى الأمام.",
+        "sample": "sample-10.png"
+      },
+      {
+        "title": "البخاخ يرشّ بنفسه",
+        "text": "في لوحة البخاخ بالأبيض والأسود، كُتِب بجانبه «Good Things Disappear Too.» (الأشياء الجيدة تختفي أيضاً). لكن البخاخ نفسه تنبت له ذراعان رفيعتان، ويحدق بعينيه الواسعتين ضاغطاً على الزناد ليرشّ إلى الخارج. وهكذا تكسر هذه الحركة الخرقاء جدية التعليق.",
+        "sample": "sample-07.png"
+      }
+    ],
+    "trick": "اختر أولاً غرضاً بارزاً وأضف له عينين دائريتين وأذرعاً وسيقاناً رفيعة. ارسم محيط الشكل ولوّنه بأقلام الشمع السميكة، واترك الخطوط المائلة والتجاوز الطفيف للحدود والفراغات البيضاء كما هي. ثم أضف عبارة قصيرة بجانبه. هكذا يبقى محيط الشكل محفوظاً بينما يبدو الرسم أخرق عمداً، فتنجح الفكاهة.",
+    "trick_prompt": "خربشة طفولية غريبة وطريفة على خلفية بيضاء مائلة إلى الكريمي، يتحول فيها العنصر الرئيسي إلى شخصية خرقاء بعينين دائريتين وأذرع وسيقان رفيعة، بتحديد محيط الشكل وتلوين مسطح بأقلام الشمع السميكة، مع الإبقاء على الخطوط المائلة وتجاوز الحدود والفراغات البيضاء، وعبارة قصيرة مكتوبة بخط اليد بجانبها.",
+    "when": "الأغراض ذات الشكل البسيط والطابع الجاد: بخاخ واحد، أو كأسا نبيذ، أو جدار قديم.",
+    "tagline": "يُبقي على عنصر واحد فقط من صورتك، ويرسم عمداً أطرف ما في شخصيته بشكل قبيح وأخرق، إلا أنه يسهل التعرّف عليه من النظرة الأولى.",
     "look": "لا يوجد عادة إلا عنصر واحد، مع إشارة أو إشارتين على الأكثر إلى المكان، ويُحذف معظم الخلفية والفوضى. تُضخَّم أطرف حركة أو تعبير أو مفارقة في الصورة: النِّسب مختلّة عمداً، والمنظور متروك، والأشكال مائلة خرقاء، والخطوط مرتخية مرتعشة، كأن من رسمها لا يجيد الرسم تماماً، لكن ذلك كله تحت السيطرة. يُلوَّن بأقلام الشمع أو الأقلام الملوّنة أو الفرشاة الجافة أو تعبئة مسطّحة خشنة تتجاوز الخطوط وتترك فراغات وحبيبات، بألوان قليلة هي أكثر ألوان الصورة حيوية. الأرضية نظيفة فاتحة مع فراغ أبيض كثير، والنص لا يتجاوز تعليقاً ساخراً أو ملاحظة عابرة مكتوبة على عجل.",
-    "traits": ["قبيح وظريف", "رسم يدوي مائل", "اختلال مقصود", "عنصر واحد", "قلم شمع خشن", "قليل وغريب وأخرق ودقيق"],
+    "traits": ["قبيح ولطيف", "رسم يدوي مائل وغير منتظم", "غير دقيق عمداً", "عنصر واحد", "أقلام شمع خشنة", "مختزل، غريب، أخرق، دقيق الشبه"],
     "good": [
       "حيوانات ذات شخصية أو تعبير واضح: قطة تحدّق بغضب، كلب يميل برأسه، إوزة فاتحة منقارها",
       "لحظات فيها شيء من الحرج أو المفارقة: شخص بلّله المطر، وجه بعد تذوّق شيء حامض، سيارة صغيرة محمّلة فوق طاقتها",

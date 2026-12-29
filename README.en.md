@@ -1,6 +1,6 @@
 <div align="center">
 
-# XXD Panel 083｜Ugly-Cute Character Journal
+# XXD Panel 083｜Little Crayon Monsters · Naïve Doodle · Drip Coffee Bag
 
 **Keeps one subject from your photo and draws its funniest trait deliberately ugly and clumsy, yet instantly recognisable.**
 
@@ -19,10 +19,31 @@
 
 ## What it is
 
+Around here, drawing too neatly counts as losing. Red flowers, a spray bottle and a tiled building all sprout skinny arms and legs, turning into wonky little crayon monsters.
+
+**What to look for**
+
+<table>
+  <tr>
+    <td valign="top" width="50%"><img src="./assets/examples/sample-10.png" alt="A boxy tiled building drawn crooked"><br><strong>A boxy tiled building drawn crooked</strong><br>In the New Year's tiled-building piece, the little grey dots on the wall go all wonky. The wall edges and window frames, straight in the photo, are drawn crooked too. Thin legs poke out from the bottom edge, and with the building leaning over, the cold, hard wall looks ready to hop forward.</td>
+    <td valign="top" width="50%"><img src="./assets/examples/sample-07.png" alt="The spray bottle pulls its own trigger"><br><strong>The spray bottle pulls its own trigger</strong><br>In the black-and-white spray-bottle piece, the text beside it reads “Good Things Disappear Too.” Yet the bottle grows thin arms, stares wide-eyed and squeezes its own trigger, sending a spray outwards. That silly move completely punctures a serious aside.</td>
+  </tr>
+</table>
+
+**Steal this trick:** Pick one standout object and turn it into a naïve doodle with round eyes and thin arms and legs. Outline and colour it with a thick crayon, leaving crooked lines, strokes spilling slightly past the edge and uncoloured gaps right where they are. Finish with a short phrase. Keeping the outline recognisable while making the drawing clumsy on purpose is what makes the joke land.
+
+Copy this line:
+
+> An ugly-cute naïve doodle on a pale off-white background, turning the main subject into a clumsy character with round eyes and thin arms and legs, outlined and coloured in flat fills with a thick crayon, keeping crooked lines, colour spilling slightly past the lines and uncoloured gaps, paired with a short handwritten phrase beside it.
+
+**When to use it:** Simple, straight-faced things: a spray bottle, two wine glasses or an old wall.
+
+**Formerly:** Ugly-Cute Character Journal<br>**Keywords:** Ugly-cute · Wonky hand drawing · Deliberately off · Single subject · Rough crayon · Sparse, odd, clumsy, accurate
+
+### Good to know
+
 A Skill for AI agents such as Claude Code and Codex. Give it a photo and it paints a finished PNG following the original Panel 083 prompt.
 
-- **What it looks like:** There is usually only one subject, with at most one or two essential hints of setting, and almost all background and clutter removed. The funniest action, expression or contrast in the photo is exaggerated: proportions are deliberately off, perspective is dropped, shapes are lopsided and clumsy, and outlines are loose and shaky, as if drawn by someone who can't quite draw, but under control. Colour goes on in crayon, coloured pencil, dry brush or rough flat fills that cross lines, leave gaps and show grain, using only a few of the photo's most spirited colours. The ground is clean and pale with lots of white space, and the text is at most one jotted quip or aside.
-- **Keywords:** Ugly-cute · Wonky hand drawing · Deliberately off · Single subject · Rough crayon · Sparse, odd, clumsy, accurate
 - **What you can make:** A top–bottom comparison (photo above, design below), a left–right comparison, the design alone, or a wallpaper set for phone, tablet, desktop and watch. Pick several at once, at any ratio or exact pixel size.
 - **What it is not:** Not a filter and not a template: every image is redrawn from your photo, and each photo is its own job.
 
